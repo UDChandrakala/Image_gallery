@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                Image Gallery
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Heading -->
+
+    <section class="hero">
+
+        <h1>Responsive Image Gallery</h1>
+
+        <p>
+            Explore beautiful images from different categories.
+        </p>
+
+    </section>
+
+    <!-- Filter Buttons -->
+
+    <section class="buttons">
+
+        <button class="filter-btn" data-filter="all">All</button>
+
+        <button class="filter-btn" data-filter="nature">Nature</button>
+
+        <button class="filter-btn" data-filter="cars">Cars</button>
+
+        <button class="filter-btn" data-filter="animals">Animals</button>
+
+        <button class="filter-btn" data-filter="food">Food</button>
+
+    </section>
+
+    <!-- Image Gallery -->
+
+    <section class="gallery">
+
+        <!-- Nature -->
+
+        <img src="images/nature_img_1.jpg" class="gallery-item" data-category="nature" alt="Nature">
+        <img src="images/nature_img_2.jpg" class="gallery-item" data-category="nature" alt="Nature">
+        <img src="images/nature_img_3.jpg" class="gallery-item" data-category="nature" alt="Nature">
+        <img src="images/nature_img_4.jpg" class="gallery-item" data-category="nature" alt="Nature">
+        <img src="images/nature_img_5.jpg" class="gallery-item" data-category="nature" alt="Nature">
+
+        <!-- Cars -->
+
+        <img src="images/car_img_1.jpg" class="gallery-item" data-category="cars" alt="Car">
+        <img src="images/car_img_2.jpg" class="gallery-item" data-category="cars" alt="Car">
+        <img src="images/car_img_3.jpg" class="gallery-item" data-category="cars" alt="Car">
+        <img src="images/car_img_4.jpg" class="gallery-item" data-category="cars" alt="Car">
+        <img src="images/car_img_5.jpg" class="gallery-item" data-category="cars" alt="Car">
+
+        <!-- Animals -->
+
+        <img src="images/animal_img_1.jpg" class="gallery-item" data-category="animals" alt="Animal">
+        <img src="images/animal_img_2.jpg" class="gallery-item" data-category="animals" alt="Animal">
+        <img src="images/animal_img_3.jpg" class="gallery-item" data-category="animals" alt="Animal">
+        <img src="images/animal_img_4.jpg" class="gallery-item" data-category="animals" alt="Animal">
+        <img src="images/animal_img_5.jpg" class="gallery-item" data-category="animals" alt="Animal">
+
+        <!-- Food -->
+
+        <img src="images/food_img_1.jpg" class="gallery-item" data-category="food" alt="Food">
+        <img src="images/food_img_2.jpg" class="gallery-item" data-category="food" alt="Food">
+        <img src="images/food_img_3.jpg" class="gallery-item" data-category="food" alt="Food">
+        <img src="images/food_img_4.jpg" class="gallery-item" data-category="food" alt="Food">
+        <img src="images/food_img_5.jpg" class="gallery-item" data-category="food" alt="Food">
+
+    </section>
+
+    <!-- Lightbox -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">&#10094;</button>
+
+        <img class="lightbox-image" src="" alt="Preview">
+
+        <button class="next">&#10095;</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
